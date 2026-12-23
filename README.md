@@ -30,7 +30,7 @@ Supported input extensions are BMP, GIF, JPEG, PNG, TIFF, and WebP. Sharp Forge 
 - The .NET 8 Desktop Runtime to run a framework-dependent build.
 - The .NET 8 SDK or later to build from source.
 
-## Development setup
+## Building from source
 
 1. Clone the repository.
 2. Run `Build\Setup.bat` once. The script downloads the pinned Real-ESRGAN runtime and PyTorch-to-NCNN model converter into `SharpForge\Runtime\realesrgan`.
